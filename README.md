@@ -171,18 +171,20 @@ Postman and Open Collection request collections.
 - [Paradox Authentication User Permissions API](https://apis.io/collections/paradox/postman-paradox-user-permissions-api/)
 - [Paradox Authentication Users API](https://apis.io/collections/paradox/postman-paradox-users-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Paradox — jsonschema rules](https://apis.io/rules/paradox/paradox-jsonschema-spectral-rules/)
+- [Paradox API Rules](https://apis.io/rules/paradox/paradox-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Paradox Authentication](https://apis.io/security/paradox/paradox-authentication/)
 - [Paradox Domain Security](https://apis.io/security/paradox/paradox-domain-security/)
+- [Paradox Trust Center](https://apis.io/security/paradox/paradox-trust-center/)
 
 #### OAuth scopes (1)
 
@@ -217,6 +219,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://readme.paradox.ai/changelog)
 - [Blog](https://www.paradox.ai/blog)
 - [Security](https://www.paradox.ai/legal/security)
+- [Compliance](https://www.paradox.ai/legal/security)
 - [Terms of service](https://www.paradox.ai/legal/service-terms)
 - [Privacy policy](https://www.paradox.ai/legal/privacy-policy)
 - [GitHub](https://github.com/ParadoxAI)
@@ -224,18 +227,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 59.2 |
+| Discoverability | 73.2 |
+| Contract quality | 66.5 |
 | Contract governance | 9.8 |
-| Operational transparency | 42.1 |
-| Developer ergonomics | 31.0 |
-| Access clarity | 32.9 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 41.7 |
+| Access clarity | 42.6 |
 
-**Agent readiness 24.3** — agent-aware
+**Agent readiness 29.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -245,7 +248,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -260,6 +263,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.8** — Telecommunications
 
