@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-APIs and resources for Paradox, a conversational AI recruiting assistant platform powered by Olivia, an AI assistant that automates candidate screening, interview scheduling, and hiring workflows through chat, SMS, and mobile-driven experiences.
+Paradox provides a conversational AI hiring platform that automates candidate screening, interview scheduling, and hiring workflows via chat, SMS, and mobile-driven experiences. The solution integrates with existing ATS and HR systems, offering a conversational ATS, candidate experience agent, career site studio, and AI‑driven interview scheduling. It supports frontline workers and managers across industries such as retail, hospitality, healthcare, logistics, and manufacturing, delivering 24/7 dynamic candidate interactions and reducing time‑to‑hire. Paradox’s AI assistant Olivia engages candidates in natural language, gathers information, and coordinates interviews, helping companies streamline recruitment and improve candidate experience.
 
 **Areas:** Artificial Intelligence · Candidate Screening · Chatbots · Conversational AI · Hiring Automation · HR Technology · Interview Scheduling · Recruiting · SMS · Talent Acquisition
 
